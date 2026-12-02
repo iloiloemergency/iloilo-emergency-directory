@@ -1,0 +1,1583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Iloilo Emergency Directory with emergency contacts, calamity guidance, evacuation areas and official information links."
+    >
+
+    <title>Iloilo Emergency Directory</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+<!-- ==========================================
+     TOP NAVIGATION
+========================================== -->
+
+<nav class="top-nav">
+
+    <div class="nav-container">
+
+        <a href="#home" class="logo">
+            Iloilo Emergency Directory
+        </a>
+
+        <button
+            id="menu-button"
+            class="menu-button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+        >
+            Menu
+        </button>
+
+        <div
+            id="nav-links"
+            class="nav-links"
+        >
+
+            <a href="#directory">
+                Directory
+            </a>
+
+            <a href="#calamities">
+                Calamities
+            </a>
+
+            <a href="#evacuation">
+                Evacuation
+            </a>
+
+            <a href="#donations">
+                Donations
+            </a>
+
+            <a href="#official-updates">
+                Official Updates
+            </a>
+
+            <a href="#developers">
+                Developers
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ==========================================
+     HERO
+========================================== -->
+
+<header id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">
+            PUBLIC SAFETY INFORMATION
+        </p>
+
+        <h1>
+            Iloilo Emergency Directory
+        </h1>
+
+        <p class="hero-description">
+            Quick access to emergency contacts,
+            calamity guidance, evacuation information
+            and official public-safety resources.
+        </p>
+
+        <p class="updated">
+            Information reviewed: 2 December 2026
+        </p>
+
+    </div>
+
+</header>
+
+
+
+<!-- ==========================================
+     911 EMERGENCY BANNER
+========================================== -->
+
+<section class="emergency-banner">
+
+    <div class="emergency-content">
+
+        <p class="emergency-small">
+            FOR IMMEDIATE EMERGENCIES
+        </p>
+
+        <h2>
+            CALL 911
+        </h2>
+
+        <p>
+            National Emergency Hotline
+        </p>
+
+        <a
+            href="tel:911"
+            class="call-911"
+        >
+            Call 911
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<main>
+
+
+<!-- ==========================================
+     IMPORTANT NOTICE
+========================================== -->
+
+<section class="intro">
+
+    <div class="info-box">
+
+        <strong>
+            Important
+        </strong>
+
+        <p>
+            Emergency conditions can change quickly.
+            Follow instructions from official government
+            agencies, emergency responders, your barangay
+            and the appropriate DRRM office.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     QUICK EMERGENCY CHOICES
+========================================== -->
+
+<section
+    id="calamities"
+    class="content-section"
+>
+
+    <div class="section-heading">
+
+        <p class="section-label">
+            QUICK EMERGENCY GUIDANCE
+        </p>
+
+        <h2>
+            What Emergency Are You Facing?
+        </h2>
+
+        <p>
+            Choose an emergency to view short safety
+            reminders, emergency contacts and official
+            information sources.
+        </p>
+
+    </div>
+
+
+    <div
+        id="calamity-buttons"
+        class="calamity-grid"
+    >
+    </div>
+
+
+    <div
+        id="calamity-details"
+        class="calamity-details"
+        aria-live="polite"
+    >
+
+        <div class="empty-guidance">
+
+            <h3>
+                Select an emergency above
+            </h3>
+
+            <p>
+                Short instructions and useful official
+                links will appear here.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     EMERGENCY DIRECTORY
+========================================== -->
+
+<section
+    id="directory"
+    class="directory-section alternate"
+>
+
+    <div class="section-heading">
+
+        <p class="section-label">
+            CONTACT DIRECTORY
+        </p>
+
+        <h2>
+            Find Emergency Information
+        </h2>
+
+        <p>
+            Search for an organisation, emergency
+            service or location.
+        </p>
+
+    </div>
+
+
+    <div class="search-controls">
+
+        <input
+            type="search"
+            id="search"
+            placeholder="Search emergency information..."
+            aria-label="Search emergency information"
+        >
+
+
+        <select
+            id="area-filter"
+            aria-label="Select area"
+        >
+
+            <option value="all">
+                All Areas
+            </option>
+
+            <option value="iloilo-city">
+                Iloilo City
+            </option>
+
+            <option value="iloilo-province">
+                Iloilo Province
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <div class="filters">
+
+        <button
+            class="filter-button active"
+            data-category="all"
+        >
+            All
+        </button>
+
+        <button
+            class="filter-button"
+            data-category="hotline"
+        >
+            Hotlines
+        </button>
+
+        <button
+            class="filter-button"
+            data-category="emergency"
+        >
+            Emergency Services
+        </button>
+
+        <button
+            class="filter-button"
+            data-category="police"
+        >
+            Police
+        </button>
+
+        <button
+            class="filter-button"
+            data-category="fire"
+        >
+            Fire & Rescue
+        </button>
+
+        <button
+            class="filter-button"
+            data-category="medical"
+        >
+            Medical
+        </button>
+
+        <button
+            class="filter-button"
+            data-category="donation"
+        >
+            Donations
+        </button>
+
+    </div>
+
+
+    <p id="result-count"></p>
+
+
+    <div id="card-container">
+
+
+        <!-- ILOILO CITY CDRRMO -->
+
+        <article
+            class="card"
+            data-category="emergency hotline"
+            data-area="iloilo-city"
+        >
+
+            <div class="card-header">
+
+                <span class="badge verified">
+                    Official Contact
+                </span>
+
+                <span class="location-tag">
+                    Iloilo City
+                </span>
+
+            </div>
+
+            <h3>
+                Iloilo City CDRRMO / ICER-USAR
+            </h3>
+
+            <p class="location">
+                Gaisano ICARE, Gaisano ICC Compound,
+                Barangay San Rafael, Mandurriao,
+                Iloilo City 5000
+            </p>
+
+            <p class="number">
+                0919-066-1554
+            </p>
+
+            <p class="secondary-number">
+                (033) 339-7171<br>
+                (033) 333-2333<br>
+                (033) 335-1554
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="tel:09190661554"
+                    class="button call"
+                >
+                    Call
+                </a>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Gaisano+ICARE+Iloilo+City"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Google Maps
+                </a>
+
+                <a
+                    href="https://maps.apple.com/?q=Gaisano+ICARE+Iloilo+City"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Apple Maps
+                </a>
+
+                <a
+                    href="https://www.waze.com/ul?q=Gaisano%20ICARE%20Iloilo%20City&navigate=yes"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Waze
+                </a>
+
+                <a
+                    href="https://cdrrmo.iloilocity.gov.ph/"
+                    target="_blank"
+                    rel="noopener"
+                    class="button official"
+                >
+                    Official Website
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- OPERATIONS CENTRE -->
+
+        <article
+            class="card"
+            data-category="emergency hotline"
+            data-area="iloilo-city"
+        >
+
+            <div class="card-header">
+
+                <span class="badge verified">
+                    Official Contact
+                </span>
+
+                <span class="location-tag">
+                    Operations
+                </span>
+
+            </div>
+
+            <h3>
+                Iloilo City Operations Center
+            </h3>
+
+            <p class="number">
+                0919-066-2333
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="tel:09190662333"
+                    class="button call"
+                >
+                    Call
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- BFP -->
+
+        <article
+            class="card"
+            data-category="emergency hotline fire"
+            data-area="iloilo-city"
+        >
+
+            <div class="card-header">
+
+                <span class="badge verified">
+                    Official Contact
+                </span>
+
+                <span class="location-tag">
+                    Fire & Rescue
+                </span>
+
+            </div>
+
+            <h3>
+                BFP Search & Rescue
+            </h3>
+
+            <p class="number">
+                0966-052-0061
+            </p>
+
+            <p class="secondary-number">
+                (033) 337-3011
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="tel:09660520061"
+                    class="button call"
+                >
+                    Call
+                </a>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=BFP+Search+and+Rescue+Iloilo+City"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Google Maps
+                </a>
+
+                <a
+                    href="https://maps.apple.com/?q=BFP+Search+and+Rescue+Iloilo+City"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Apple Maps
+                </a>
+
+                <a
+                    href="https://www.waze.com/ul?q=BFP%20Search%20and%20Rescue%20Iloilo%20City"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Waze
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- POLICE -->
+
+        <article
+            class="card"
+            data-category="emergency hotline police"
+            data-area="iloilo-city"
+        >
+
+            <div class="card-header">
+
+                <span class="badge verified">
+                    Official Contact
+                </span>
+
+                <span class="location-tag">
+                    Police
+                </span>
+
+            </div>
+
+            <h3>
+                Iloilo City Police Office
+            </h3>
+
+            <p class="number">
+                0998-598-6241
+            </p>
+
+            <p class="secondary-number">
+                (033) 335-0299
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="tel:09985986241"
+                    class="button call"
+                >
+                    Call
+                </a>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Iloilo+City+Police+Office"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Google Maps
+                </a>
+
+                <a
+                    href="https://maps.apple.com/?q=Iloilo+City+Police+Office"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Apple Maps
+                </a>
+
+                <a
+                    href="https://www.waze.com/ul?q=Iloilo%20City%20Police%20Office"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Waze
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- RED CROSS -->
+
+        <article
+            class="card"
+            data-category="emergency hotline medical donation"
+            data-area="iloilo-city"
+        >
+
+            <div class="card-header">
+
+                <span class="badge verified">
+                    Official Contact
+                </span>
+
+                <span class="location-tag">
+                    Humanitarian
+                </span>
+
+            </div>
+
+            <h3>
+                Philippine Red Cross Iloilo
+            </h3>
+
+            <p class="number">
+                0917-117-0066
+            </p>
+
+            <p class="notice">
+                Contact first for current emergency
+                assistance or donation arrangements.
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="tel:09171170066"
+                    class="button call"
+                >
+                    Call
+                </a>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Philippine+Red+Cross+Iloilo"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Google Maps
+                </a>
+
+                <a
+                    href="https://maps.apple.com/?q=Philippine+Red+Cross+Iloilo"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Apple Maps
+                </a>
+
+                <a
+                    href="https://www.waze.com/ul?q=Philippine%20Red%20Cross%20Iloilo"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Waze
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- FEDERATION FIRE -->
+
+        <article
+            class="card"
+            data-category="emergency hotline fire"
+            data-area="iloilo-city"
+        >
+
+            <div class="card-header">
+
+                <span class="badge verified">
+                    Official Contact
+                </span>
+
+                <span class="location-tag">
+                    Fire
+                </span>
+
+            </div>
+
+            <h3>
+                Federation Fire Iloilo
+            </h3>
+
+            <p class="number">
+                (033) 337-9760
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="tel:+63333379760"
+                    class="button call"
+                >
+                    Call
+                </a>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Federation+Fire+Iloilo"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Google Maps
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- ICAG -->
+
+        <article
+            class="card"
+            data-category="emergency hotline"
+            data-area="iloilo-city"
+        >
+
+            <div class="card-header">
+
+                <span class="badge verified">
+                    Official Contact
+                </span>
+
+                <span class="location-tag">
+                    Emergency
+                </span>
+
+            </div>
+
+            <h3>
+                Iloilo Citizens Action Group (ICAG)
+            </h3>
+
+            <p class="number">
+                (033) 337-5931
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="tel:+63333375931"
+                    class="button call"
+                >
+                    Call
+                </a>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Iloilo+Citizens+Action+Group"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Google Maps
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- TRAFFIC -->
+
+        <article
+            class="card"
+            data-category="emergency hotline police"
+            data-area="iloilo-city"
+        >
+
+            <div class="card-header">
+
+                <span class="badge verified">
+                    Official Contact
+                </span>
+
+                <span class="location-tag">
+                    Traffic
+                </span>
+
+            </div>
+
+            <h3>
+                Iloilo City Traffic and Transportation
+                Management Office
+            </h3>
+
+            <p class="number">
+                (033) 339-1127
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="tel:+63333391127"
+                    class="button call"
+                >
+                    Call
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- PROVINCIAL DRRMO -->
+
+        <article
+            class="card"
+            data-category="emergency hotline"
+            data-area="iloilo-province"
+        >
+
+            <div class="card-header">
+
+                <span class="badge verified">
+                    Provincial Government
+                </span>
+
+                <span class="location-tag">
+                    Iloilo Province
+                </span>
+
+            </div>
+
+            <h3>
+                Iloilo Provincial DRRMO
+            </h3>
+
+            <p class="location">
+                3rd Floor, Left Wing,
+                Iloilo Provincial Capitol,
+                Bonifacio Drive, Iloilo City
+            </p>
+
+            <p class="number">
+                (033) 328-7920
+            </p>
+
+            <p class="secondary-number">
+                (033) 328-7900 loc. 120
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="tel:+63333287920"
+                    class="button call"
+                >
+                    Call
+                </a>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Iloilo+Provincial+Capitol"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Google Maps
+                </a>
+
+                <a
+                    href="https://maps.apple.com/?q=Iloilo+Provincial+Capitol"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Apple Maps
+                </a>
+
+                <a
+                    href="https://www.waze.com/ul?q=Iloilo%20Provincial%20Capitol"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Waze
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+    <div id="no-results">
+
+        <h3>
+            No matching information found
+        </h3>
+
+        <p>
+            Try another service, organisation or area.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     EVACUATION AREAS
+========================================== -->
+
+<section
+    id="evacuation"
+    class="content-section"
+>
+
+    <div class="section-heading">
+
+        <p class="section-label">
+            EVACUATION
+        </p>
+
+        <h2>
+            Iloilo City Evacuation Areas
+        </h2>
+
+        <p>
+            These locations were previously reported
+            as evacuation sites. Confirm current
+            activation before travelling.
+        </p>
+
+    </div>
+
+
+    <div class="warning-box">
+
+        <strong>
+            Confirm before proceeding
+        </strong>
+
+        <p>
+            A location appearing here does not mean
+            the location is currently open as an
+            evacuation centre.
+        </p>
+
+    </div>
+
+
+    <div class="evacuation-tools">
+
+        <input
+            type="search"
+            id="evacuation-search"
+            placeholder="Search evacuation area..."
+            aria-label="Search evacuation areas"
+        >
+
+        <select
+            id="district-filter"
+            aria-label="Filter by district"
+        >
+
+            <option value="all">
+                All Districts
+            </option>
+
+            <option value="Molo">
+                Molo
+            </option>
+
+            <option value="Arevalo">
+                Arevalo
+            </option>
+
+            <option value="La Paz">
+                La Paz
+            </option>
+
+            <option value="Lapuz">
+                Lapuz
+            </option>
+
+            <option value="Jaro">
+                Jaro
+            </option>
+
+            <option value="Mandurriao">
+                Mandurriao
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <p id="evacuation-count"></p>
+
+
+    <div
+        id="evacuation-container"
+        class="evacuation-grid"
+    >
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     MUNICIPAL DIRECTORY
+========================================== -->
+
+<section class="content-section alternate">
+
+    <div class="section-heading">
+
+        <p class="section-label">
+            ILOILO PROVINCE
+        </p>
+
+        <h2>
+            Municipal & City Directory
+        </h2>
+
+        <p>
+            Select a municipality or city to search
+            for its local DRRM office using your
+            preferred navigation service.
+        </p>
+
+    </div>
+
+
+    <div class="municipality-control">
+
+        <select id="municipality-select">
+
+            <option value="">
+                Select municipality or city
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <div
+        id="municipality-result"
+        class="municipality-result"
+    >
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     DONATION INFORMATION
+========================================== -->
+
+<section
+    id="donations"
+    class="content-section"
+>
+
+    <div class="section-heading">
+
+        <p class="section-label">
+            DONATIONS
+        </p>
+
+        <h2>
+            Donation Coordination
+        </h2>
+
+        <p>
+            Donation locations change depending on
+            the emergency. Confirm an active and
+            official donation drive before bringing
+            goods or sending funds.
+        </p>
+
+    </div>
+
+
+    <div class="donation-alert">
+
+        <strong>
+            No permanent donation drop-off point is
+            claimed by this directory.
+        </strong>
+
+        <p>
+            Contact an official response office first
+            and verify the receiving location, schedule,
+            accepted items and authorised payment
+            details.
+        </p>
+
+    </div>
+
+
+    <div class="donation-grid">
+
+
+        <div class="simple-card">
+
+            <h3>
+                Iloilo City CDRRMO
+            </h3>
+
+            <p>
+                Contact the city emergency office for
+                current emergency information.
+            </p>
+
+            <a href="tel:09190661554">
+                Call 0919-066-1554
+            </a>
+
+        </div>
+
+
+        <div class="simple-card">
+
+            <h3>
+                Philippine Red Cross Iloilo
+            </h3>
+
+            <p>
+                Ask about active assistance or donation
+                arrangements before proceeding.
+            </p>
+
+            <a href="tel:09171170066">
+                Call 0917-117-0066
+            </a>
+
+        </div>
+
+
+        <div class="simple-card">
+
+            <h3>
+                Iloilo Provincial DRRMO
+            </h3>
+
+            <p>
+                Provincial disaster coordination
+                contact.
+            </p>
+
+            <a href="tel:+63333287920">
+                Call (033) 328-7920
+            </a>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     OFFICIAL UPDATES
+========================================== -->
+
+<section
+    id="official-updates"
+    class="content-section alternate"
+>
+
+    <div class="section-heading">
+
+        <p class="section-label">
+            OFFICIAL INFORMATION
+        </p>
+
+        <h2>
+            Official Updates & Resources
+        </h2>
+
+        <p>
+            Use official sources for changing
+            conditions, warnings and advisories.
+        </p>
+
+    </div>
+
+
+    <div class="official-grid">
+
+
+        <article class="official-card">
+
+            <div class="official-icon">
+                IC
+            </div>
+
+            <h3>
+                Iloilo City CDRRMO
+            </h3>
+
+            <p>
+                Official city disaster information,
+                resources and emergency contacts.
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="https://cdrrmo.iloilocity.gov.ph/"
+                    target="_blank"
+                    rel="noopener"
+                    class="button official"
+                >
+                    Website
+                </a>
+
+                <a
+                    href="https://www.facebook.com/IloiloCityDRRMOOfficial/"
+                    target="_blank"
+                    rel="noopener"
+                    class="button facebook"
+                >
+                    Facebook
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="official-card">
+
+            <div class="official-icon">
+                IP
+            </div>
+
+            <h3>
+                Iloilo Provincial DRRMO
+            </h3>
+
+            <p>
+                Provincial disaster coordination
+                information.
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="https://iloilo.gov.ph/index.php/en/node/56"
+                    target="_blank"
+                    rel="noopener"
+                    class="button official"
+                >
+                    Website
+                </a>
+
+                <a
+                    href="https://www.facebook.com/iloilopdrrmo/"
+                    target="_blank"
+                    rel="noopener"
+                    class="button facebook"
+                >
+                    Facebook
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="official-card">
+
+            <div class="official-icon">
+                PA
+            </div>
+
+            <h3>
+                PAGASA
+            </h3>
+
+            <p>
+                Weather forecasts, tropical-cyclone
+                bulletins, heavy-rainfall warnings
+                and flood information.
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="https://www.pagasa.dost.gov.ph/"
+                    target="_blank"
+                    rel="noopener"
+                    class="button official"
+                >
+                    Website
+                </a>
+
+                <a
+                    href="https://www.pagasa.dost.gov.ph/flood"
+                    target="_blank"
+                    rel="noopener"
+                    class="button"
+                >
+                    Flood Information
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="official-card">
+
+            <div class="official-icon">
+                PH
+            </div>
+
+            <h3>
+                PHIVOLCS
+            </h3>
+
+            <p>
+                Official earthquake, tsunami,
+                volcano and related hazard information.
+            </p>
+
+            <div class="actions">
+
+                <a
+                    href="https://www.phivolcs.dost.gov.ph/"
+                    target="_blank"
+                    rel="noopener"
+                    class="button official"
+                >
+                    Website
+                </a>
+
+                <a
+                    href="https://www.facebook.com/PHIVOLCS/"
+                    target="_blank"
+                    rel="noopener"
+                    class="button facebook"
+                >
+                    Facebook
+                </a>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     DEVELOPERS
+========================================== -->
+
+<section
+    id="developers"
+    class="developers-section"
+>
+
+    <div class="section-heading centre">
+
+        <p class="section-label">
+            ABOUT THE PROJECT
+        </p>
+
+        <h2>
+            Get to Know the Developers
+        </h2>
+
+        <p>
+            Meet the student developers behind the
+            Iloilo Emergency Directory.
+        </p>
+
+    </div>
+
+
+    <div class="developer-grid">
+
+
+        <div class="developer-card">
+
+            <span>
+                PROJECT MEMBER
+            </span>
+
+            <h3>
+                Amiel Gabrielle Tacanloy
+            </h3>
+
+        </div>
+
+
+        <div class="developer-card">
+
+            <span>
+                PROJECT MEMBER
+            </span>
+
+            <h3>
+                Precious Leigh Ann Centina
+            </h3>
+
+        </div>
+
+
+        <div class="developer-card">
+
+            <span>
+                PROJECT MEMBER
+            </span>
+
+            <h3>
+                Anna Katrina Muyuela
+            </h3>
+
+        </div>
+
+
+        <div class="developer-card">
+
+            <span>
+                PROJECT MEMBER
+            </span>
+
+            <h3>
+                Johna Paula Tayhopon
+            </h3>
+
+        </div>
+
+
+        <div class="developer-card manager">
+
+            <span>
+                PROJECT MANAGER
+            </span>
+
+            <h3>
+                Samantha Ashleigh Tirazona
+            </h3>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     FINAL SAFETY MESSAGE
+========================================== -->
+
+<section class="final-warning">
+
+    <h2>
+        In an immediate emergency, call 911.
+    </h2>
+
+    <p>
+        Do not rely only on this website during an
+        active disaster. Follow official government
+        and emergency-service instructions.
+    </p>
+
+</section>
+
+
+</main>
+
+
+
+<!-- ==========================================
+     BACK TO TOP
+========================================== -->
+
+<button
+    id="back-to-top"
+    class="back-to-top"
+    aria-label="Back to top"
+>
+    ↑
+</button>
+
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer>
+
+    <h3>
+        Iloilo Emergency Directory
+    </h3>
+
+    <p>
+        Emergency and public-safety information
+        for Iloilo.
+    </p>
+
+    <p class="footer-small">
+        Student-developed information resource.
+    </p>
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

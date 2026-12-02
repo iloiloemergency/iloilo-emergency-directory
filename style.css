@@ -1,0 +1,1825 @@
+/* ==========================================
+   ILOILO EMERGENCY DIRECTORY
+   VERSION 3 - CORRECTED CSS
+========================================== */
+
+:root {
+    --red: #b42335;
+    --red-dark: #861a28;
+    --red-deep: #68131e;
+
+    --blue: #175581;
+    --blue-dark: #113e60;
+    --blue-light: #eef6fb;
+
+    --green: #177447;
+    --green-dark: #105c38;
+    --green-light: #e8f7ef;
+
+    --yellow: #fff4d6;
+    --yellow-dark: #765700;
+
+    --purple: #70446e;
+    --purple-light: #f6edf5;
+
+    --facebook: #1877f2;
+
+    --text: #20252a;
+    --grey: #64717d;
+
+    --background: #f4f6f8;
+    --white: #ffffff;
+
+    --border: #dce2e7;
+
+    --dark: #17232d;
+
+    --shadow:
+        0 5px 18px rgba(0, 0, 0, 0.06);
+}
+
+
+/* ==========================================
+   BASIC RESET
+========================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background: var(--background);
+
+    color: var(--text);
+
+    line-height: 1.6;
+}
+
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* ==========================================
+   TOP NAVIGATION
+========================================== */
+
+.top-nav {
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    background:
+        rgba(255, 255, 255, 0.97);
+
+    border-bottom:
+        1px solid var(--border);
+}
+
+
+.nav-container {
+    max-width: 1120px;
+
+    min-height: 66px;
+
+    margin: auto;
+
+    padding: 0 20px;
+
+    display: flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    gap: 20px;
+}
+
+
+.logo {
+    color: var(--red-dark);
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    font-size: 17px;
+}
+
+
+.nav-links {
+    display: flex;
+
+    align-items:
+        center;
+
+    gap: 18px;
+}
+
+
+.nav-links a {
+    color: var(--text);
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+
+.nav-links a:hover {
+    color: var(--red);
+}
+
+
+.menu-button {
+    display: none;
+
+    border:
+        1px solid var(--border);
+
+    background: white;
+
+    color: var(--blue);
+
+    border-radius: 8px;
+
+    padding: 8px 12px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero {
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #f7f9fa
+        );
+
+    border-bottom:
+        1px solid var(--border);
+
+    padding:
+        68px 20px;
+}
+
+
+.hero-content {
+    max-width: 1050px;
+
+    margin: auto;
+}
+
+
+.eyebrow {
+    color: var(--red);
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+}
+
+
+.hero h1 {
+    color: var(--red-dark);
+
+    font-size: 44px;
+
+    line-height: 1.1;
+
+    margin-bottom: 15px;
+}
+
+
+.hero-description {
+    color: var(--grey);
+
+    font-size: 18px;
+
+    max-width: 680px;
+
+    margin-bottom: 16px;
+}
+
+
+.updated {
+    display: inline-block;
+
+    color: var(--blue);
+
+    background:
+        var(--blue-light);
+
+    border-radius: 30px;
+
+    padding: 6px 11px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   BIG 911 SECTION
+========================================== */
+
+.emergency-banner {
+    background:
+        linear-gradient(
+            135deg,
+            var(--red),
+            var(--red-deep)
+        );
+
+    color: white;
+
+    text-align: center;
+
+    padding: 44px 20px;
+}
+
+
+.emergency-content {
+    max-width: 650px;
+
+    margin: auto;
+}
+
+
+.emergency-small {
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+
+.emergency-banner h2 {
+    color: white;
+
+    font-size: 52px;
+
+    line-height: 1;
+
+    margin: 10px 0;
+}
+
+
+.emergency-banner p {
+    margin-bottom: 17px;
+}
+
+
+.call-911 {
+    display: inline-block;
+
+    text-decoration: none;
+
+    color: var(--red);
+
+    background: white;
+
+    border-radius: 10px;
+
+    padding: 13px 30px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+
+.call-911:hover {
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 8px 22px
+        rgba(0, 0, 0, 0.18);
+}
+
+
+/* ==========================================
+   INTRO
+========================================== */
+
+.intro {
+    max-width: 1080px;
+
+    margin: auto;
+
+    padding:
+        30px 20px 0;
+}
+
+
+.info-box {
+    background:
+        var(--yellow);
+
+    border:
+        1px solid #edd99c;
+
+    border-left:
+        5px solid #d0a72c;
+
+    border-radius: 10px;
+
+    padding: 18px;
+}
+
+
+.info-box strong {
+    display: block;
+
+    color: #664d00;
+
+    margin-bottom: 4px;
+}
+
+
+.info-box p {
+    color: #5d543a;
+
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   MAIN SECTIONS
+========================================== */
+
+.content-section,
+.directory-section,
+.developers-section {
+    max-width: 1080px;
+
+    margin: auto;
+
+    padding:
+        58px 20px;
+}
+
+
+.alternate {
+    max-width: none;
+
+    background: white;
+
+    padding-left:
+        max(
+            20px,
+            calc((100% - 1080px) / 2)
+        );
+
+    padding-right:
+        max(
+            20px,
+            calc((100% - 1080px) / 2)
+        );
+}
+
+
+.section-heading {
+    max-width: 720px;
+
+    margin-bottom: 26px;
+}
+
+
+.section-heading.centre,
+.section-heading.center {
+    text-align: center;
+
+    margin-left: auto;
+
+    margin-right: auto;
+}
+
+
+.section-label {
+    color: var(--red);
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 1.7px;
+
+    margin-bottom: 5px;
+}
+
+
+.section-heading h2 {
+    font-size: 31px;
+
+    line-height: 1.2;
+
+    margin-bottom: 8px;
+}
+
+
+.section-heading > p:last-child {
+    color: var(--grey);
+}
+
+
+/* ==========================================
+   CALAMITY BUTTONS
+========================================== */
+
+.calamity-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+
+.calamity-button {
+    min-height: 125px;
+
+    border:
+        1px solid var(--border);
+
+    background: white;
+
+    border-radius: 14px;
+
+    padding: 18px;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    box-shadow:
+        var(--shadow);
+
+    transition: 0.15s;
+}
+
+
+.calamity-button:hover {
+    transform:
+        translateY(-2px);
+
+    border-color:
+        #b8ccd9;
+}
+
+
+.calamity-button.active {
+    border:
+        2px solid var(--blue);
+
+    background:
+        var(--blue-light);
+}
+
+
+.calamity-icon {
+    display: block;
+
+    font-size: 27px;
+
+    margin-bottom: 7px;
+}
+
+
+.calamity-title {
+    display: block;
+
+    color: var(--text);
+
+    font-size: 16px;
+
+    font-weight: bold;
+}
+
+
+.calamity-subtitle {
+    display: block;
+
+    color: var(--grey);
+
+    font-size: 12px;
+
+    margin-top: 3px;
+}
+
+
+/* ==========================================
+   CALAMITY INSTRUCTION PANEL
+========================================== */
+
+.calamity-details {
+    background: white;
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 15px;
+
+    box-shadow:
+        var(--shadow);
+
+    overflow: hidden;
+}
+
+
+.empty-guidance {
+    text-align: center;
+
+    padding: 35px 20px;
+}
+
+
+.empty-guidance h3 {
+    margin-bottom: 5px;
+}
+
+
+.empty-guidance p {
+    color: var(--grey);
+}
+
+
+.guidance-panel {
+    padding: 23px;
+}
+
+
+.guidance-top {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding-bottom: 17px;
+
+    margin-bottom: 18px;
+
+    border-bottom:
+        1px solid var(--border);
+}
+
+
+.guidance-icon {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-shrink: 0;
+
+    width: 50px;
+
+    height: 50px;
+
+    border-radius: 12px;
+
+    background:
+        var(--blue-light);
+
+    font-size: 25px;
+}
+
+
+.guidance-top h3 {
+    font-size: 23px;
+
+    line-height: 1.2;
+}
+
+
+.guidance-top p {
+    color: var(--grey);
+
+    font-size: 13px;
+}
+
+
+.guidance-alert {
+    background: #fdebed;
+
+    border-left:
+        5px solid var(--red);
+
+    border-radius: 8px;
+
+    padding: 14px;
+
+    margin-bottom: 18px;
+}
+
+
+.guidance-alert strong {
+    color: var(--red-dark);
+}
+
+
+.guidance-steps {
+    margin:
+        12px 0 20px 21px;
+}
+
+
+.guidance-steps li {
+    margin-bottom: 9px;
+
+    padding-left: 3px;
+}
+
+
+.guidance-source {
+    color: var(--grey);
+
+    background: #f6f8fa;
+
+    border-radius: 8px;
+
+    padding: 12px;
+
+    font-size: 12px;
+
+    margin-top: 18px;
+}
+
+
+/* ==========================================
+   SEARCH + AREA FILTER
+========================================== */
+
+.search-controls,
+.evacuation-tools {
+    display: grid;
+
+    grid-template-columns:
+        2fr 1fr;
+
+    gap: 12px;
+
+    margin-bottom: 17px;
+}
+
+
+#search,
+#area-filter,
+#evacuation-search,
+#district-filter,
+#municipality-select {
+    width: 100%;
+
+    background: white;
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 10px;
+
+    padding: 14px 15px;
+
+    color: var(--text);
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+
+#search:focus,
+#area-filter:focus,
+#evacuation-search:focus,
+#district-filter:focus,
+#municipality-select:focus {
+    border-color:
+        var(--blue);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(23, 85, 129, 0.10);
+}
+
+
+/* ==========================================
+   FILTERS
+========================================== */
+
+.filters {
+    display: flex;
+
+    gap: 8px;
+
+    overflow-x: auto;
+
+    padding:
+        4px 0 16px;
+
+    scrollbar-width: thin;
+}
+
+
+.filter-button {
+    flex-shrink: 0;
+
+    border:
+        1px solid var(--border);
+
+    background: white;
+
+    color: var(--text);
+
+    border-radius: 28px;
+
+    padding: 10px 16px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+.filter-button:hover {
+    background:
+        var(--blue-light);
+}
+
+
+.filter-button.active {
+    color: white;
+
+    background:
+        var(--blue);
+
+    border-color:
+        var(--blue);
+}
+
+
+#result-count,
+#evacuation-count {
+    color: var(--grey);
+
+    font-size: 13px;
+
+    margin-bottom: 15px;
+}
+
+
+/* ==========================================
+   DIRECTORY GRID
+========================================== */
+
+#card-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+    gap: 15px;
+}
+
+
+.card {
+    background: white;
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 14px;
+
+    padding: 20px;
+
+    box-shadow:
+        var(--shadow);
+
+    transition: 0.15s;
+}
+
+
+.card:hover {
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 8px 24px
+        rgba(0, 0, 0, 0.08);
+}
+
+
+.card-header {
+    display: flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    gap: 10px;
+
+    margin-bottom: 13px;
+}
+
+
+.badge,
+.location-tag {
+    display: inline-block;
+
+    border-radius: 20px;
+
+    padding: 5px 9px;
+
+    font-size: 11px;
+
+    font-weight: bold;
+}
+
+
+.badge.verified {
+    color: var(--green);
+
+    background:
+        var(--green-light);
+}
+
+
+.location-tag {
+    color: var(--blue);
+
+    background:
+        var(--blue-light);
+}
+
+
+.card h3 {
+    font-size: 20px;
+
+    line-height: 1.3;
+
+    margin-bottom: 8px;
+}
+
+
+.location {
+    color: var(--grey);
+
+    font-size: 14px;
+
+    margin-bottom: 9px;
+}
+
+
+.number {
+    color: var(--blue);
+
+    font-size: 21px;
+
+    font-weight: bold;
+
+    margin-top: 7px;
+}
+
+
+.secondary-number {
+    color: var(--grey);
+
+    font-size: 14px;
+
+    margin-top: 3px;
+}
+
+
+.notice {
+    background:
+        var(--yellow);
+
+    border-left:
+        4px solid #d0a72c;
+
+    border-radius: 7px;
+
+    color: #5d5438;
+
+    padding: 10px;
+
+    margin-top: 10px;
+
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.actions {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-top: 16px;
+}
+
+
+.button {
+    display: inline-block;
+
+    text-decoration: none;
+
+    border:
+        1px solid var(--border);
+
+    background: white;
+
+    color: var(--blue);
+
+    border-radius: 8px;
+
+    padding: 9px 12px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    transition: 0.15s;
+}
+
+
+.button:hover {
+    background:
+        var(--blue-light);
+}
+
+
+.button.call {
+    color: white;
+
+    background:
+        var(--green);
+
+    border-color:
+        var(--green);
+}
+
+
+.button.call:hover {
+    background:
+        var(--green-dark);
+}
+
+
+.button.danger {
+    color: white;
+
+    background:
+        var(--red);
+
+    border-color:
+        var(--red);
+}
+
+
+.button.official {
+    color: white;
+
+    background:
+        var(--blue);
+
+    border-color:
+        var(--blue);
+}
+
+
+.button.facebook {
+    color: white;
+
+    background:
+        var(--facebook);
+
+    border-color:
+        var(--facebook);
+}
+
+
+/* ==========================================
+   NO RESULTS
+========================================== */
+
+#no-results {
+    display: none;
+
+    text-align: center;
+
+    background: white;
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 12px;
+
+    padding: 35px 20px;
+
+    margin-top: 15px;
+}
+
+
+#no-results p {
+    color: var(--grey);
+}
+
+
+/* ==========================================
+   EVACUATION
+========================================== */
+
+.warning-box,
+.donation-alert {
+    background:
+        var(--yellow);
+
+    border:
+        1px solid #ead489;
+
+    border-left:
+        5px solid #d0a72c;
+
+    border-radius: 10px;
+
+    padding: 17px;
+
+    margin-bottom: 20px;
+}
+
+
+.warning-box strong,
+.donation-alert strong {
+    display: block;
+
+    color:
+        var(--yellow-dark);
+
+    margin-bottom: 3px;
+}
+
+
+.warning-box p,
+.donation-alert p {
+    color: #5d5538;
+
+    font-size: 14px;
+}
+
+
+.evacuation-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+    gap: 14px;
+}
+
+
+.evacuation-card {
+    background: white;
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 14px;
+
+    padding: 19px;
+
+    box-shadow:
+        var(--shadow);
+}
+
+
+.evacuation-card .district {
+    display: inline-block;
+
+    color:
+        var(--yellow-dark);
+
+    background:
+        var(--yellow);
+
+    border-radius: 20px;
+
+    padding: 4px 9px;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    margin-bottom: 9px;
+}
+
+
+.evacuation-card h3 {
+    font-size: 18px;
+
+    line-height: 1.3;
+
+    margin-bottom: 6px;
+}
+
+
+.evacuation-card p {
+    color: var(--grey);
+
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   MUNICIPALITY
+========================================== */
+
+.municipality-control,
+.municipality-result {
+    max-width: 670px;
+}
+
+
+.municipality-result {
+    margin-top: 18px;
+}
+
+
+.municipality-card {
+    background:
+        var(--blue-light);
+
+    border:
+        1px solid #c9dfed;
+
+    border-radius: 14px;
+
+    padding: 20px;
+}
+
+
+.municipality-card h3 {
+    color: var(--blue);
+
+    font-size: 22px;
+
+    margin-bottom: 7px;
+}
+
+
+.municipality-card p {
+    color: var(--grey);
+
+    margin-bottom: 10px;
+}
+
+
+/* ==========================================
+   DONATIONS
+========================================== */
+
+.donation-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            3,
+            minmax(0, 1fr)
+        );
+
+    gap: 15px;
+}
+
+
+.simple-card {
+    background: white;
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 14px;
+
+    padding: 20px;
+
+    box-shadow:
+        var(--shadow);
+}
+
+
+.simple-card h3 {
+    margin-bottom: 8px;
+}
+
+
+.simple-card p {
+    color: var(--grey);
+
+    font-size: 14px;
+
+    margin-bottom: 14px;
+}
+
+
+.simple-card a {
+    color: var(--green);
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   OFFICIAL UPDATES
+========================================== */
+
+.official-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+    gap: 15px;
+}
+
+
+.official-card {
+    background: white;
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 14px;
+
+    padding: 20px;
+
+    box-shadow:
+        var(--shadow);
+}
+
+
+.official-icon {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 46px;
+
+    height: 46px;
+
+    background:
+        var(--blue);
+
+    color: white;
+
+    border-radius: 12px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    margin-bottom: 12px;
+}
+
+
+.official-card h3 {
+    margin-bottom: 7px;
+}
+
+
+.official-card p {
+    color: var(--grey);
+
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   DEVELOPERS
+========================================== */
+
+.developers-section {
+    padding-top: 65px;
+
+    padding-bottom: 65px;
+}
+
+
+.developer-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            5,
+            minmax(0, 1fr)
+        );
+
+    gap: 12px;
+}
+
+
+.developer-card {
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    min-height: 135px;
+
+    background: white;
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 14px;
+
+    text-align: center;
+
+    padding: 18px 12px;
+
+    box-shadow:
+        var(--shadow);
+}
+
+
+.developer-card span {
+    color: var(--red);
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 8px;
+}
+
+
+.developer-card h3 {
+    font-size: 16px;
+
+    line-height: 1.35;
+}
+
+
+.developer-card.manager {
+    background:
+        linear-gradient(
+            145deg,
+            #ffffff,
+            var(--purple-light)
+        );
+
+    border-color:
+        #dcc6da;
+}
+
+
+.developer-card.manager span {
+    color: var(--purple);
+}
+
+
+/* ==========================================
+   FINAL WARNING
+========================================== */
+
+.final-warning {
+    background:
+        var(--red-dark);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+
+.final-warning h2 {
+    color: white;
+
+    font-size: 28px;
+
+    margin-bottom: 7px;
+}
+
+
+.final-warning p {
+    max-width: 670px;
+
+    margin: auto;
+
+    color: #f2dfe2;
+}
+
+
+/* ==========================================
+   BACK TO TOP
+========================================== */
+
+.back-to-top {
+    display: none;
+
+    position: fixed;
+
+    right: 20px;
+
+    bottom: 20px;
+
+    z-index: 900;
+
+    width: 45px;
+
+    height: 45px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background:
+        var(--blue);
+
+    color: white;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 18px
+        rgba(0, 0, 0, 0.2);
+}
+
+
+.back-to-top.show {
+    display: block;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    background:
+        var(--dark);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 35px 20px;
+}
+
+
+footer h3 {
+    margin-bottom: 5px;
+}
+
+
+footer p {
+    color: #ccd4da;
+}
+
+
+.footer-small {
+    color: #91a0aa;
+
+    font-size: 12px;
+
+    margin-top: 10px;
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+    .calamity-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .developer-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .donation-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .nav-container {
+        min-height: 62px;
+
+        padding: 12px 16px;
+
+        flex-wrap: wrap;
+    }
+
+
+    .logo {
+        font-size: 15px;
+
+        max-width: 220px;
+    }
+
+
+    .menu-button {
+        display: block;
+    }
+
+
+    .nav-links {
+        display: none;
+
+        width: 100%;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 6px;
+
+        padding: 8px 0 5px;
+    }
+
+
+    .nav-links.open {
+        display: flex;
+    }
+
+
+    .nav-links a {
+        background:
+            var(--background);
+
+        border-radius: 8px;
+
+        padding: 10px 12px;
+    }
+
+
+    .hero {
+        padding: 45px 18px;
+    }
+
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+
+    .emergency-banner {
+        padding: 36px 18px;
+    }
+
+
+    .emergency-banner h2 {
+        font-size: 43px;
+    }
+
+
+    .intro {
+        padding-left: 16px;
+
+        padding-right: 16px;
+    }
+
+
+    .content-section,
+    .directory-section,
+    .developers-section {
+        padding: 44px 16px;
+    }
+
+
+    .alternate {
+        padding-left: 16px;
+
+        padding-right: 16px;
+    }
+
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+
+    .calamity-grid {
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(0, 1fr)
+            );
+
+        gap: 9px;
+    }
+
+
+    .calamity-button {
+        min-height: 112px;
+
+        padding: 14px;
+    }
+
+
+    .calamity-icon {
+        font-size: 24px;
+    }
+
+
+    .calamity-title {
+        font-size: 14px;
+    }
+
+
+    .search-controls,
+    .evacuation-tools {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    #card-container,
+    .evacuation-grid,
+    .official-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .card-header {
+        align-items:
+            flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .actions {
+        display: grid;
+
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(0, 1fr)
+            );
+    }
+
+
+    .button {
+        text-align: center;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        min-height: 42px;
+    }
+
+
+    .developer-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .developer-card {
+        min-height: auto;
+    }
+
+
+    .back-to-top {
+        right: 15px;
+
+        bottom: 15px;
+    }
+
+}
+
+
+/* ==========================================
+   VERY SMALL PHONES
+========================================== */
+
+@media (max-width: 390px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+
+    .emergency-banner h2 {
+        font-size: 38px;
+    }
+
+
+    .calamity-grid {
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .calamity-button {
+        min-height: auto;
+    }
+
+
+    .actions {
+        grid-template-columns:
+            1fr;
+    }
+
+}
